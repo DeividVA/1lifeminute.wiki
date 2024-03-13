@@ -36,11 +36,11 @@ Sería un juego de pago único, de bajo precio, alrededor de 20 €.
 
 ### **En base a esos segmentos de mercado... ¿Cuál crees que es el potencial de ventas/interés que tiene tu videojuego?**
 
+### **¿Qué parámetros (mecánicas, formas de interacción...) debería incluir tu videojuego para ser atractivo en esos segmentos de mercado?**
+
 ## ¿Cómo es tu Buyer Persona?
 
 ## ¿Cómo lograr que esos potenciales compradores de tu videojuego conozcan de su existencia?
-
-### **¿Qué parámetros (mecánicas, formas de interacción...) debería incluir tu videojuego para ser atractivo en esos segmentos de mercado?**
 
 ### **¿Qué acciones de comunicación harías para posicionarte en esos segmentos de mercado?**
 
