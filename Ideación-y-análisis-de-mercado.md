@@ -51,6 +51,8 @@ Sería un juego de pago único, de bajo precio, alrededor de 20 €.
 ## ¿Cómo enfocarías estos aspectos para llegar a desarrollar este videojuego?
 
 ### La producción.
+
 ### La publicación.
+
 ### La gestión.
 
