@@ -1,13 +1,13 @@
 ## ¿Cuál es tu idea?
 
 **¿Cuál es el concepto básico del juego? En otras palabras, ¿de qué se trata el juego en términos generales?**
-1LifeMinute es un juego de plataformas y puzles de estética retro pixel art, que representa la vida de un personaje. Cada nivel es un año de vida y tiene un contador de tiempo de un minuto. Artísticamente los niveles representarán ese paso del tiempo conforme a la edad del personaje y las situaciones que pueda encontrar. Estarán basados en la vida real (escuela, casa, oficina, gimnasio) pero con una estética pixel art y un toque surreal y cómico para que resulten atractivos y para que sirva de alivio a la severidad de la temática.
+1LifeMinute es un juego de plataformas y puzles de estética retro pixel art, que representa la vida de un personaje. Cada nivel es un año de vida y tiene un contador de tiempo de un minuto. Los retos se harán cada vez más complejos para reflejar también esa idea. La temática es profunda aunque visualmente se pretende abordarla con una mirada amable y cómica, que provoque una sonrisa, aunque también habrá momentos más oscuros. Artísticamente los niveles representarán ese paso del tiempo conforme a la edad del personaje y las situaciones que pueda encontrar. Estarán basados en la vida real (escuela, casa, oficina, gimnasio, bar, restaurante, supermercado) con esa estética pixel art que le dé un toque surreal y divertido. 
 
 **¿Cuál es el género del juego? ¿Es un juego de aventuras, de estrategia, de simulación, de rol, etc.?**
 Plataformas y resolución de puzles.
 
 **¿Quiénes son los personajes principales del juego? ¿Qué los hace interesantes y únicos?**
-El avatar tendrá un diseño simpático y con encanto, con un aire chibi, a lo Megaman, y cómico, a lo Kunio Kun, que atraiga a jugadores casual y a la vez a amantes del retro. Podría seleccionarse entre su versión masculina y femenina.
+El avatar tendrá un diseño simpático y con encanto, con un aire chibi, a lo Megaman, y cómico, a lo Kunio Kun, que atraiga a jugadores casual y a la vez a amantes del retro. Podría seleccionarse entre su versión masculina y femenina. Parte de la gracia es la propia evolución.
 
 **¿Cuál es la historia del juego? ¿Cuál es el trasfondo y la ambientación del juego?**
 Quiere representar el paso del tiempo. De ahí que el personaje principal comience siendo un niño y vaya creciendo y envejeciendo conforme avanzamos niveles.
@@ -33,5 +33,10 @@ Sería un juego de pago único, de bajo precio, alrededor de 20 €.
 ## ¿A quién le interesa?
 
 **¿Cuáles son los segmentos de mercado (países, tipo de jugador/a...) a los que va destinado la idea del videojuego?**
+
+
 **En base a esos segmentos de mercado... ¿Cuál crees que es el potencial de ventas/interés que tiene tu videojuego?**
+
+
 **¿Qué parámetros (mecánicas, formas de interacción...) debería incluir tu videojuego para ser atractivo en esos segmentos de mercado?**
+
