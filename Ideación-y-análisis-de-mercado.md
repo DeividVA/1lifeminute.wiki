@@ -51,6 +51,14 @@ Para diferenciarse de otros juegos, serían importantes el arte, la estética y 
 
 ## ¿Cómo es tu Buyer Persona?
 
+### Hubspot
+
+![Buyer Persona Henry](https://raw.githubusercontent.com/DeividVA/1lifeminute/main/web/buyerpersona.png)
+
+### Fernando Comet Template
+
+
+
 ## ¿Cómo lograr que esos potenciales compradores de tu videojuego conozcan de su existencia?
 
 Acciones en redes, publicidad, acciones llamativas, anuncios, publi callejera, aparición en revistas y 
