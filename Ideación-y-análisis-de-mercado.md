@@ -53,7 +53,7 @@ Para diferenciarse de otros juegos, serían importantes el arte, la estética y 
 
 ### Hubspot
 
-![Buyer Persona Henry](https://raw.githubusercontent.com/DeividVA/1lifeminute/main/web/buyerpersona.png)
+![Buyer Persona Henry](https://raw.githubusercontent.com/DeividVA/1lifeminute/main/web/buyerpersona-peqclean.png)
 
 ### Fernando Comet Template
 
