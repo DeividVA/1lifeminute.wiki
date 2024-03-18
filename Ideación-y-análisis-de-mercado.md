@@ -63,16 +63,34 @@ Para diferenciarse de otros juegos, serían importantes el arte, la estética y 
 
 ### ¿Qué acciones de comunicación harías para posicionarte en esos segmentos de mercado?
 
-Acciones en redes, publicidad, acciones llamativas, anuncios, publi callejera, aparición en revistas.
+* Acudir a eventos y ferias de videojuegos con enfoque en el sector indie o retro.
+* Crear y alimentar perfiles sociales con contenido del desarrollo del juego y pequeños "sneak peeks", trailers, etc.
+* Contactar con medios online y revistas en papel del sector indie y retro, planteándoles el realizar un reportaje, visitando las oficinas si esto fuera viable. 
+* Publicidad en los eventos en forma de flyers, carteles, regalos como chapas o posters y un hama del personaje.
+* Acciones llamativas como publicidad en la calle. Por ejemplo, hacer un pixel art gigante de un nivel completo en una pared que esté habilitada para graffitis o en el suelo en una acera de una calle con tiza (usando las baldosas cuadradas como píxeles). Si esto no fuera posible por legalidad, se podría desplegar un arte pixel en una lona y colocarlo.
+* Página web con mucho contenido interesante.
+* Campaña en redes sociales creando uno o varios perfiles del avatar con una foto de perfil que vaya cambiando conforme pasa el tiempo y que interactúe con los usuarios de una manera "meta", estableciendo guiños entre la realidad y el videojuego.
 
 ### ¿Qué estrategias de fidelización realizarías para conseguir que los intereses de tus potenciales compradores se alineen con los de tu estudio?
 
-Campañas de crowdfounding, regalos, etc.
+* Estar en todas las redes sociales posibles que puedan recoger público potencial.
+* Alimentar abundantemente esas redes sociales con contenido y atendiendo la retroalimentación, contestando comentarios, dudas y curiosidades de los potenciales clientes.
+* Una campaña de crowdfunding integrada en el lore, por ejemplo que el cliente invierta en "tiempo" para el personaje. Cada tier tendría una cantidad de unidades de tiempo. Las recompensas deberán ser atractivas también: ítems, wallpapers, banda sonora digital.
+* Sorteos, descuentos.
+* Hacer amigable la web para una navegación correcta.
 
 ## ¿Cómo enfocarías estos aspectos para llegar a desarrollar este videojuego?
 
 ### La producción.
 
+Si este juego se realizara en un estudio, organizaría el proyecto en base a etapas de desarrollo (sprints) dividiendo el estudio en equipos que atiendan a las fases de diseño, arte, programación, música, etc. Si fuera necesario externalizar algún apartado, se podría mandar a un profesional externo, barajando los costes.
+Para diseñar la publicidad y las campañas, contaría con un equipo de diseño dentro del estudio que realizara este trabajo que las comunicaría al equipo de producción. El productor, o productores, se encargaría de presupuestar y definir los costes y presentarlos para decidir o no la viabilidad. Una vez decidido, se elaborarían documentos de diseño para definir las líneas generales de la acción publicitaria, para empezar a trabajar.
+Las acciones publicitarias acometidas deben ser sostenibles para los recursos del estudio. Por ejemplo, para el caso de las campañas, merchandising y regalos, habrá que llegar a un adecuado término medio entre lo que se ofrece y los costes, evitando aquellas medidas que no se pueda permitir, atendiendo al personal y al tiempo disponible en el equipo, pero siendo creativos para ofrecer contenido interesante y buscando alternativas si algo no fuera viable.
+
 ### La publicación.
 
+Habría que establecer plazos razonables en los procesos de trabajo y en las fechas de lanzamiento, negociándolo con el publisher si este existiera y solicitando llegar a acuerdos. Debe ser honrada con los potenciales clientes, cumpliendo lo prometido en las campañas, y si se diera algún retraso comunicarlo en redes sin engañar.
+
 ### La gestión.
+
+Sería deseable presupuestar correctamente, en dinero y tiempo, todas las acciones publicitarias y campañas, y poder luego hacer un balance de los costes para, primero, decidir sobre la viabilidad, y segundo y una vez se lleven a cabo, poder gestionarlas correctamente.
