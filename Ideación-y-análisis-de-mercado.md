@@ -57,7 +57,7 @@ Para diferenciarse de otros juegos, serían importantes el arte, la estética y 
 
 ### Fernando Comet Template
 
-
+![Player Persona Ada](https://raw.githubusercontent.com/DeividVA/1lifeminute/main/web/playerpersonada-peq.jpg)
 
 ## ¿Cómo lograr que esos potenciales compradores de tu videojuego conozcan de su existencia?
 
