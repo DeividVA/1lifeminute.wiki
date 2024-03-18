@@ -61,11 +61,13 @@ Para diferenciarse de otros juegos, serían importantes el arte, la estética y 
 
 ## ¿Cómo lograr que esos potenciales compradores de tu videojuego conozcan de su existencia?
 
-Acciones en redes, publicidad, acciones llamativas, anuncios, publi callejera, aparición en revistas y 
-
 ### ¿Qué acciones de comunicación harías para posicionarte en esos segmentos de mercado?
 
+Acciones en redes, publicidad, acciones llamativas, anuncios, publi callejera, aparición en revistas.
+
 ### ¿Qué estrategias de fidelización realizarías para conseguir que los intereses de tus potenciales compradores se alineen con los de tu estudio?
+
+Campañas de crowdfounding, regalos, etc.
 
 ## ¿Cómo enfocarías estos aspectos para llegar a desarrollar este videojuego?
 
