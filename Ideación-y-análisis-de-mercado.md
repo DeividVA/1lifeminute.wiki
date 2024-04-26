@@ -75,7 +75,7 @@ Para diferenciarse de otros juegos, serían importantes el arte, la estética y 
 
 * Estar en todas las redes sociales posibles que puedan recoger público potencial.
 * Alimentar abundantemente esas redes sociales con contenido y atendiendo la retroalimentación, contestando comentarios, dudas y curiosidades de los potenciales clientes.
-* Una campaña de crowdfunding integrada en el lore, por ejemplo que el cliente invierta en "tiempo" para el personaje. Cada tier tendría una cantidad de unidades de tiempo. Las recompensas deberán ser atractivas también: ítems, wallpapers, banda sonora digital.
+* Una campaña de crowdfunding integrada en el lore, por ejemplo que el cliente invierta en "tiempo" para el personaje. Cada tier tendría una cantidad de unidades de tiempo. Las recompensas deberán ser atractivas también: ítems, wallpapers, banda sonora digital, aparición de personajes NPC cuyos sprites representen a los mecenas.
 * Sorteos, descuentos.
 * Hacer amigable la web para una navegación correcta.
 
