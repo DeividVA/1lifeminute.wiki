@@ -10,14 +10,11 @@
 ## DAFO del proyecto
 |Debilidades|Amenazas|Fortalezas|Oportunidades|
 | ------------ | ------------ | ------------ | ------------ |
-|Carácter primerizo del estudio|Falta de colocación en un mercado saturado y sujeto a cambios y modas temporales|Gran capacidad de trabajo y aprendizaje constante||
-|Falta de especialización técnica (puede inducir a errores de jugabilidad, bugs, etc.) |Aparición de otros títulos competidores en una línea parecida|   | | |
-|Falta de capitalización y recursos económicos|   |   |   |
-
-* Pros y cons del estudio, del sector y el nicho
-
+|Carácter primerizo del estudio|Falta de colocación en un mercado saturado y sujeto a cambios y modas temporales|Pasión por el medio, gran capacidad de trabajo y aprendizaje constante|Idea llamativa con capacidad de encontrar un nicho|
+|Falta de especialización técnica (puede inducir a errores de jugabilidad, bugs, etc.) |Aparición de otros títulos competidores en una línea parecida|Gran capacidad de adaptación y posibilidad de acudir a expertos|Valoración al alza de lo retro y los serious games|
+|Falta de capitalización y recursos económicos|Aumento coste de licencias software, obligación de cumplir con los mecenas|Posibilidad de crear una fanbase de mecenas|Hardware de desarrollo no requiere mucha potencia. Fuentes de financiación, como créditos
  
-Estimación de los recursos necesarios y costes de la producción (en función del tiempo)
+## Estimación de los recursos necesarios y costes de la producción (en función del tiempo)
 * Infraestructura, equipos, personal, salarios, tecnologías, aplicaciones, librerías...
 
 Viabilidad económica del proyecto
