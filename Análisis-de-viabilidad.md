@@ -11,7 +11,7 @@
 |Debilidades|Amenazas|Fortalezas|Oportunidades|
 | ------------ | ------------ | ------------ | ------------ |
 |Carácter primerizo del estudio|.  |. |. 
- ||Falta de especialización técnica|   |   |
+|Falta de especialización técnica|   |   |
 |Falta de capitalización y recursos económicos|   |   |   |
 
 * Pros y cons del estudio, del sector y el nicho
