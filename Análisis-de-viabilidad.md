@@ -7,8 +7,15 @@
 * Esta consideración se ha realizado con un estudio del público objetivo y la creación de un player persona, creándose un perfil que sitúa al videojuego en un target indie, para público de plataformas como Steam, fundamentalmente, o tiendas digitales de consola, a partir de unos 25 años, con tiempo libre disponible, dada la naturaleza madura de su planteamiento, pero abierto también a un público más casual o mainstream, dado el carácter dinámico y rápido de su jugabilidad.
 * No se han realizado estimaciones de ventas o predicciones de estadísticas, pero sí se han definido otros juegos como aspiración ideal y trayectoria a imitar: Braid, Spelunky o Dave the diver.
 
-DAFO del proyecto
+## DAFO del proyecto
+|Debilidades|Amenazas|Fortalezas|Oportunidades|
+| ------------ | ------------ | ------------ | ------------ |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
 * Pros y cons del estudio, del sector y el nicho
+
  
 Estimación de los recursos necesarios y costes de la producción (en función del tiempo)
 * Infraestructura, equipos, personal, salarios, tecnologías, aplicaciones, librerías...
