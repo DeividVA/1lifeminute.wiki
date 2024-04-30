@@ -10,8 +10,8 @@
 ## DAFO del proyecto
 |Debilidades|Amenazas|Fortalezas|Oportunidades|
 | ------------ | ------------ | ------------ | ------------ |
-|Carácter primerizo del estudio|.  |. |. 
-|Falta de especialización técnica|   |   |
+|Carácter primerizo del estudio|Falta de colocación en un mercado saturado y sujeto a cambios y modas temporales|Fuerte capacidad de||
+|Falta de especialización técnica (puede inducir a errores de jugabilidad, bugs, etc.) |Aparición de otros títulos competidores en una línea parecida|   ||
 |Falta de capitalización y recursos económicos|   |   |   |
 
 * Pros y cons del estudio, del sector y el nicho
