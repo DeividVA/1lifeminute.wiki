@@ -27,12 +27,21 @@ Estructura del estudio:
 Duración del proyecto
 * 8 meses: 2 meses de preproducción, 4 meses de desarrollo, 2 meses de publicación y posproducción.
 
+Tabla de estimación de costes (cantidades aproximadas y orientativas):
+
 |Coste|Cantidad|
 | --- | --- |
-| Salarios | 3 x 1200 € mensuales x 8 meses = |
-
-
-* Infraestructura, equipos, personal, salarios, tecnologías, aplicaciones, librerías...
+| Salarios | 3 x 1200 € mensuales x 8 meses = 28800 € |
+| Externalización OST | 1200 € |
+| Extras: cuotas seguros sociales| 3 x 300 € mensuales x 8 meses = 7200
+| Extras: coworking | 3 x 100 x 8 = 2400 € |
+| Extras: Licencias | Pyxel Edit en 1 equipo = 10 € | 39610
+| Extras: Licencias | Affinity Suite de diseño = 180 € |
+| Extras: Licencias | Unity Pro = 2000 € |
+| Extras: equipo | 3000 € (3 PC 's de 1000) |
+| Otros gastos | 200 € |
+| Día de las golosinas | 10 € |
+| Totales | Mínimo 30000 €, con extras 45000 € |
 
 Viabilidad económica del proyecto
 * Fuentes de financiación
