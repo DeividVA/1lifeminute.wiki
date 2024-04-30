@@ -15,6 +15,23 @@
 |Falta de capitalización y recursos económicos|Aumento coste de licencias software, obligación de cumplir con los mecenas|Posibilidad de crear una fanbase de mecenas|Hardware de desarrollo no requiere mucha potencia. Fuentes de financiación, como créditos
  
 ## Estimación de los recursos necesarios y costes de la producción (en función del tiempo)
+Equipo humano:
+* Equipo compuesto por tres personas: diseñador / productor, artista, programador.
+* Personal externo: compositor musical.
+Infraestructura:
+* En principio se trabajará desde casa online con equipos propios. 
+* Se barajará la posibilidad de pagar un coworking y trasladar el equipo allí.
+Estructura del estudio:
+* Trabajadores autónomos.
+* Se barajará constituir una empresa.
+Duración del proyecto
+* 8 meses: 2 meses de preproducción, 4 meses de desarrollo, 2 meses de publicación y posproducción.
+
+|Coste|Cantidad|
+| --- | --- |
+| Salarios | 3 x 1200 € mensuales x 8 meses = |
+
+
 * Infraestructura, equipos, personal, salarios, tecnologías, aplicaciones, librerías...
 
 Viabilidad económica del proyecto
