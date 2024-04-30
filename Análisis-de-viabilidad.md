@@ -10,7 +10,7 @@
 ## DAFO del proyecto
 |Debilidades|Amenazas|Fortalezas|Oportunidades|
 | ------------ | ------------ | ------------ | ------------ |
-|   |   |   |   |
+|Carácter primerizo del estudio|Falta de capitalización y recursos económicos|   |Falta de especialización técnica|
 |   |   |   |   |
 |   |   |   |   |
 
