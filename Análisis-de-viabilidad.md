@@ -4,8 +4,8 @@
 * Otros retos económicos, aspiraciones artísticas y necesidades de optimización se irán abordando en fases posteriores, si el proyecto sigue adelante y se demuestra viable.
 
 ## Consideración del posible éxito del proyecto en la fase de diseño
-* Esta consideración se ha realizado con un estudio del público objetivo y la creación de un player persona, creándose un perfil que sitúa al videojuego en un target indie, para público de plataformas como Steam o Ich.io, fundamentalmente, o tiendas digitales de consola, a partir de unos 25 años, con tiempo libre disponible, dada la naturaleza madura de su planteamiento, pero abierto también a un público más casual o mainstream, dado el carácter dinámico y rápido de su jugabilidad.
-* No se han realizado estimaciones de ventas o predicciones de estadísticas, pero sí se han definido otros juegos como aspiración ideal y trayectoria a imitar: Braid, Spelunky o Dave the diver.
+* Esta consideración se ha realizado con un estudio del público objetivo y la creación de un player persona, dibujando un perfil que sitúa al videojuego en un target indie, para público de plataformas como Steam o Ich.io, fundamentalmente, o tiendas digitales de consola, con tiempo libre disponible y cierta asiduidad en este hobby y a partir de unos 25 años, dada la naturaleza madura de su planteamiento, pero abierto también a un público de otras franjas y más casual o mainstream, dado el carácter dinámico y rápido de su jugabilidad.
+* No se han realizado estimaciones de ventas o predicciones de estadísticas, pero sí se han definido otros juegos como aspiración ideal y trayectoria a imitar: "Braid", "Spelunky" o "Dave the diver".
 
 ## DAFO del proyecto
 |Debilidades|Amenazas|Fortalezas|Oportunidades|
